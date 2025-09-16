@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "COT Signals",
+    "subtitle": "Built with Zara",
+    "description": "COT Signals is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://13ceaafeecf44013880ed927cbfca5c4-93zq.vercel.app",
+    "splashImageUrl": "https://13ceaafeecf44013880ed927cbfca5c4-93zq.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://13ceaafeecf44013880ed927cbfca5c4-93zq.vercel.app/image.png",
+    "tagline": "COT Signals",
+    "screenshotUrls": [
+      "https://13ceaafeecf44013880ed927cbfca5c4-93zq.vercel.app/screenshot.png",
+      "https://13ceaafeecf44013880ed927cbfca5c4-93zq.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://13ceaafeecf44013880ed927cbfca5c4-93zq.vercel.app/api/webhook"
+  }
+}
