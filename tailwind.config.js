@@ -8,12 +8,12 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        background: 'hsl(220 10% 15%)',
-        surface: 'hsl(220 10% 20%)',
-        accent: 'hsl(160 90% 50%)',
-        primary: 'hsl(220 90% 50%)',
-        'text-primary': 'hsl(0 0% 95%)',
-        'text-secondary': 'hsl(0 0% 75%)',
+        background: 'var(--background)',
+        surface: 'var(--surface)',
+        accent: 'var(--accent)',
+        primary: 'var(--primary)',
+        'text-primary': 'var(--text-primary)',
+        'text-secondary': 'var(--text-secondary)',
       },
       borderRadius: {
         'lg': '16px',
